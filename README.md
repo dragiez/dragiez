@@ -4,7 +4,7 @@ DOS IPM at Huawei Pakistan. I build apps, bots and tools in my spare time.
 
 **Featured projects**
 
-- [**DragieDonghua**](https://github.com/dragiez/DragieDonghua): Android app for following donghua with English subtitles. Search and add shows, release dates from TVmaze, native player with server fallback. Kotlin, Jetpack Compose.
+- [**DragieDonghua**](https://github.com/dragiez/DragieDonghua): Android app for watching Chinese animation donghua with English subtitles. Search and add shows, release dates from TVmaze, native player with server fallback. Kotlin, Jetpack Compose.
 - [**simply-djs**](https://github.com/dragiez/simply-djs): a simple, beginner-friendly Discord.js package.
 
 **Tech I use**
